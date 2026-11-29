@@ -4,7 +4,7 @@ permalink: /Books/Thompson-Generation Rising.md
 aliases:
   - "Generation Rising: A Future with Hope for the United Methodist Church"
 title: Thompson-Generation Rising
-modified: 2026-11-17T16:21:29.300Z
+modified: 2026-11-27T22:05:35.914Z
 ---
 
 # Generation Rising
@@ -64,6 +64,10 @@ The current generation of Jesus' followers in the church are restless, wanting t
 Three things that are necessary for us to learn to follow Jesus in the present:
 
 First, following Jesus is something other than living the easy consumer lifestyle to which most of us have become accustomed in this culture. _— location: [270](kindle://book?action=open\&asin=B004U5GB6S\&location=270) ^ref-22353_
+
+---
+
+three things that are necessary for us to learn to follow Jesus in the present: First, following Jesus is something other than living the easy consumer lifestyle to which most of us have become accustomed in this culture. — location: [270](kindle://book?action=open\&asin=B004U5GB6S\&location=270) ^ref-22353
 
 ---
 
@@ -260,5 +264,39 @@ The church may retain language of worship and even its own understanding of orth
 ---
 
 distortion?" It is all too easy for mission to become a bad word when it starts to serve as the handmaiden of a powerful nation's incursions into a weaker one—assisting the work of imperialism, cultural jingoism, racism, sexism, and the like. — location: [1482](kindle://book?action=open\&asin=B004U5GB6S\&location=1482) ^ref-55874
+
+---
+
+Confirmation is first and foremost a reaffirmation of baptism, which is to say it carries and seals a young person's identity in Jesus Christ within the covenant community of the church. — location: [1956](kindle://book?action=open\&asin=B004U5GB6S\&location=1956) ^ref-55345
+
+---
+
+we can also say that confirmation is sacramental: it is a means of grace (if not an actual sacrament) in which God has been known to show up—and thus it has importance for both our justification and sanctification. — location: [1961](kindle://book?action=open\&asin=B004U5GB6S\&location=1961) ^ref-50095
+
+---
+
+— location: [1962](kindle://book?action=open\&asin=B004U5GB6S\&location=1962) ^ref-65535
+
+No biblical basis for the event or process, or that it is sacramental.
+
+---
+
+a confirmation program incorporates a robust "ecology" of Christian practices that are known to be major factors in youth spiritual formation.6 That ecology includes several components: (1) rituals; (2) clear expectations; (3) regular participation in worship; (4) relationships with caring adult mentors; (5) involvement and training of parents; (6) teaching about and reflecting on Christian practices and beliefs; and (7) opportunities to develop competencies through service and leadership. — location: [1970](kindle://book?action=open\&asin=B004U5GB6S\&location=1970) ^ref-6165
+
+---
+
+chapter 10 YOUNG ADULTS: MEMBERS OF THE BODY Julie O'Neal — location: [2111](kindle://book?action=open\&asin=B004U5GB6S\&location=2111) ^ref-42867
+
+---
+
+The hazing period in the United Methodist Church can last a decade, and will almost certainly mire the pledges in debt. — location: [2289](kindle://book?action=open\&asin=B004U5GB6S\&location=2289) ^ref-37732
+
+---
+
+what happened to the very first Methodists in the years following their commitment to a life of discipleship at the University of Oxford in England. They first realized that the core of Christianity is bound up in holiness of heart and life—a type of life marked by the love of God and neighbor that is the very expression of present salvation. — location: [2627](kindle://book?action=open\&asin=B004U5GB6S\&location=2627) ^ref-48855
+
+---
+
+Wesley's "Farther Appeal to Men of Reason and Religion." He writes, "Now if by salvation we mean a present salvation from sin, we cannot say holiness is the condition of it: for it is the thing itself. Salvation, in this sense, and holiness, are synonymous terms." — location: [3065](kindle://book?action=open\&asin=B004U5GB6S\&location=3065) ^ref-7715
 
 ---

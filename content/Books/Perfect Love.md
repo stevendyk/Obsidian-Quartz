@@ -2,7 +2,7 @@
 publish: true
 permalink: /Books/Perfect Love.md
 title: Perfect Love
-modified: 2026-11-17T22:11:46.146Z
+modified: 2026-11-18T17:34:19.299Z
 tags:
   - sanctification
 ---
@@ -14,7 +14,8 @@ tags:
 - [Perfect Love - Kindle](https://www.amazon.com/Perfect-Love-Recovering-Sanctification-Methodist-ebook/dp/B09575NT38/)
 - [Perfect Love - author videos](https://drive.google.com/drive/folders/1WquhVXv4rf72kT71RPJ1NNR4HL02CUmR?usp=sharing)
 - [Indescribably - Pressing On](https://thewoodlandsmethodist.org/series/indescribable/pressing-on) _- Bishop Hayes sermon, 260927_
-- reference PDF workbook at iCloud Drive, My Media, Ebooks, PDF
+- [[Thompson-Generation Rising|Generation Rising: A Future with Hope for the United Methodist Church]]
+- Reference the workbook at iCloud Drive, My Media, Ebooks, PDF
 
 ---
 
