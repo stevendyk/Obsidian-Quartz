@@ -2,7 +2,7 @@
 publish: true
 permalink: /kog/Bible/Mark/Mark 10.md
 title: Mark 10
-modified: 2026-12-01T15:12:03.325Z
+modified: 2026-12-01T15:20:44.177Z
 ---
 
 #### Resources
@@ -40,10 +40,9 @@ L. Healing of Blind Bartimaeus in Jericho  [Mark 10:46-52](https://www.bible.com
 
 ##### Pivotal transition
 
-Previous: Jesus ministry, teaching, miracles.
-Following: Jesus death and resurrection
+In this section, Mark transitions from Jesus' ministry, teaching, and miracles to His death and resurrection. Mark 10:45 neatly summarizes the theme for this book.
 
-Chronological:
+Chronological: _At this point, Jesus begins his journey to Jerusalem, to his death and resurrection_
 
 > [!Bible] [Mark 10:32 NLT](https://www.bible.com/bible/116/MRK.10.32)
 > They were now on the way up to Jerusalem, and Jesus was walking ahead of them. The disciples were filled with awe, and the people following behind were overwhelmed with fear. Taking the twelve disciples aside, Jesus once more began to describe everything that was about to happen to him.
