@@ -2,7 +2,7 @@
 publish: true
 permalink: /kog/Bible/Mark/Mark 10.md
 title: Mark 10
-modified: 2026-11-29T20:28:41.257Z
+modified: 2026-12-01T15:06:27.440Z
 ---
 
 #### Resources
@@ -45,8 +45,10 @@ Following: Jesus death and resurrection
 
 Chronological:
 
+> [!Bible] [Mark 10:32 NLT](https://www.bible.com/bible/116/MRK.10.32)
+> They were now on the way up to Jerusalem, and Jesus was walking ahead of them. The disciples were filled with awe, and the people following behind were overwhelmed with fear. Taking the twelve disciples aside, Jesus once more began to describe everything that was about to happen to him.
+
 > [!Bible] [Mark 10:17 NLT](https://www.bible.com/bible/116/MRK.10.17)
-> As Jesus was starting out on his way to Jerusalem, a man came running up to him, knelt down, and asked, “Good Teacher, what must I do to inherit eternal life?”
 
 Thematic:
 
